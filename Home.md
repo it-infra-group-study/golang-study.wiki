@@ -4,8 +4,10 @@
 ## 커리큘럼
 
 1. 환경 설정하기
+   - [Go 설치하기](https://thebook.io/006806/ch01/02/)
 2. 고 패스와 고 모듈
 3. 고 기초 문법
+   - https://gosudaweb.gitbooks.io/effective-go-in-korean/
 4. 고루틴과 채널
 5. 실습: 고를 이용한 SMTP 서버 구축
 6. 부록: 주로 사용하는 패키지와 godoc.org 보는 법
