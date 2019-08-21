@@ -1,5 +1,8 @@
 # 설치하기(가장빨리 만나는 Go 언어)
 
+설치 부분은 링크를 참조한다.
+[링크](http://pyrasis.com/book/GoForTheReallyImpatient/Unit02)
+
 > ```bash
 > #!/usr/bin/env bash
 > wget https://dl.google.com/go/go1.12.5.linux-amd64.tar.gz
