@@ -97,6 +97,4 @@ Windows 는 msi 설치 파일을 받아서 설치한다.
 
 설치 파일이 아닌 zip 파일은 `C:\Go` 폴더에 압축을 해제합니다. 그리고 제어판 → 시스템 및 보안 → 시스템 → 고급 시스템 설정 → 고급 → 환경 변수의 Path에 `C:\Go\bin` 폴더를 추가합니다.
 
-
-
-
+![설치이미지](https://github.com/it-infra-group-study/golang-study/blob/master/assets/img/1_.png)
