@@ -6,6 +6,11 @@
 1. 환경 설정하기
    - [Go 설치하기](https://thebook.io/006806/ch01/02/)
    - [Go 설치하기!(가장빨리만나는 Go 언어)](https://github.com/it-infra-group-study/golang-study/wiki/Go-설치하기!)
+   * 환경 설정 목록(Plugin 등)
+      1. Vim
+      2. VScode
+      3. Goland
+         1. [Plugin](test)
 2. 고 패스와 고 모듈
 3. 고 기초 문법
    - https://gosudaweb.gitbooks.io/effective-go-in-korean/
