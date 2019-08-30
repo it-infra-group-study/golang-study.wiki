@@ -10,7 +10,7 @@
       1. Vim
       2. VScode
       3. Goland
-         1. [유용한 Plugin](test)
+         1. [유용한 Plugin](golandPluginList)
 2. 고 패스와 고 모듈
 3. 고 기초 문법
    - https://gosudaweb.gitbooks.io/effective-go-in-korean/
