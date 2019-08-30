@@ -1,4 +1,4 @@
-# Goland 사용 시 유용한 Plugin List 입니다.  
+## Goland 사용 시 유용한 Plugin List 입니다.  
 
 ### 설치한 List  
 
