@@ -8,7 +8,7 @@
    - [Go 설치하기!(가장빨리만나는 Go 언어)](https://github.com/it-infra-group-study/golang-study/wiki/Go-설치하기!)
    * 환경 설정 목록(Plugin 등)
       1. Vim
-      2. VScode
+      2. VSCode
       3. Goland
          1. [유용한 Plugin](golandPluginList)
 2. 고 패스와 고 모듈
