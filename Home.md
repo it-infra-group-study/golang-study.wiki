@@ -35,6 +35,8 @@
 ## Tools
 - https://github.com/divan/gotrace
 - https://github.com/sqs/goreturns
+- [online json -> toml 변환](https://mholt.github.io/json-to-go/)
+- [online toml -> json 변환](http://toml-online-parser.ovonick.com/)
 
 ## Go로 개발중인 오픈소스 목록
 - [테라폼](https://github.com/hashicorp/terraform)
